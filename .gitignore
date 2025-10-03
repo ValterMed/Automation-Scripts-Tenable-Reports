@@ -1,0 +1,48 @@
+# Monthly report folders
+Enero-*/
+Febrero-*/
+Marzo-*/
+Abril-*/
+Mayo-*/
+Junio-*/
+Julio-*/
+Agosto-*/
+Septiembre-*/
+Octubre-*/
+Noviembre-*/
+Diciembre-*/
+January-*/
+February-*/
+March-*/
+April-*/
+May-*/
+June-*/
+July-*/
+August-*/
+September-*/
+October-*/
+November-*/
+December-*/
+
+# Keep downloaded_files folder but ignore its contents
+downloaded_files/*
+!downloaded_files/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.python-version
